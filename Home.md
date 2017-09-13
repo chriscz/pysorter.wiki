@@ -1,5 +1,5 @@
 Welcome to the pysorter wiki!
-* [FAQ](FrequentlyAskedQuestions)
+* [FAQ](Frequently-Asked-Questions)
 
 
 
