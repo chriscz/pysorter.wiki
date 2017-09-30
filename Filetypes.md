@@ -47,7 +47,7 @@ rules:
   certs:
     pat: '\.(?i)cer$'
     dst: 'certificates/'
-skips: ['\.yaml$', '\.idea$', '\.pyc$', '\.mid[i|di]$']
+  skips: ['\.yaml$', '\.idea$', '\.pyc$', '\.mid[i|di]$']
 ```
 
 Breaking down this example we find the following directives:
