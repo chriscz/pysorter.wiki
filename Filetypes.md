@@ -9,8 +9,9 @@ A proposed specification by example:
 config:
   # mimetypes etc added in rules.py
   # TODO: clarify necessity of config header
-  version: v0.1
+  version: 1
 
+# Below we show various styles for defining 
 rules:
   prefix: 'organized/'
   archives:
@@ -39,14 +40,16 @@ rules:
         - 'scrapbook_factory/'
       - - '\.(?i)cdr$'
         - 'corel/'
-    skips: ['\.idea$','\.git*']
+    skips: ['\.idea$','\.git.*']
   contacts:
     patterns:
       - pat: '\.(?i)vcf$'
         dst: 'contacts/'
+  # singular rule, .e. no group
   certs:
     pat: '\.(?i)cer$'
     dst: 'certificates/'
+  # global skip definition
   skips: ['\.yaml$', '\.idea$', '\.pyc$', '\.mid[i|di]$']
 ```
 
@@ -74,13 +77,13 @@ this is the priority for the group. sets precedent for conflicting rules.
 
 ##### dst:
 
-this is the group destination prefix, at this point we have prefix/dst/ for the current group destination
+this is the group destination prefix, at this point we have `{prefix}/{dst}/` for the current group destination
 
 ##### patterns:
 
 this keyword indicates that we are in a group, i.e. there will be multiple pattern/dest pairs. This is what the parser looks for to determine if an item is a group.
 
-The list with no key name is the patterns that are matched to the group destination. The other pat/dst pairs inherit the group destination (i.e. prefix/dst/dst)
+The list with no key name is the patterns that are matched to the group destination. The other pat/dst pairs inherit the group destination (i.e. {prefix}/{dst}/)
 
 #### skips
 
